@@ -4,7 +4,7 @@ import { Card } from "@/components/ui/card";
 
 const skills = [
   { name: "Problem Solver", icon: <Code2 className="w-5 h-5" />, description: "Analytical thinking and efficient solutions" },
-  { name: "CyberSecurity Enthusiast", icon: <Briefcase className="w-5 h-5" />, description: "Passionate about security, vulnerability analysis, and best practices" },
+  { name: "CyberSecurity Enthusiast", icon: <Briefcase className="w-5 h-5" />, description: "Focused on security, vulnerabilities, and best practices." },
   { name: "Backend Developer", icon: <Code2 className="w-5 h-5" />, description: "Building scalable APIs and server-side applications" },
   { name: "Python Developer", icon: <Code2 className="w-5 h-5" />, description: "Developing efficient scripts, automation, and backend systems" }
 ];
@@ -21,7 +21,7 @@ const timeline = [
     title: "Development",
     icon: <Code2 className="w-6 h-6" />,
     content: "Full Stack Development (MERN & PERN)",
-    year: "2022 - Present",
+    year: "2024 - Present",
     details: "Building scalable web applications and APIs"
   }
 ];
@@ -86,7 +86,7 @@ const About = () => {
                   transition={{ duration: 0.2 }}
                 />
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Full Stack Developer and B.Tech CSE student with a passion for building scalable web apps. Experienced in React, Node.js, Postgres, MongoDB, and more, with a solid grasp of system design and clean coding practices.
+                  Software Developer with hands-on SDE internship experience and practical expertise in building web applications using the MERN and PERN stacks. Skilled in Node.js, Express.js, React.js, MongoDB, PostgreSQL, and REST API development, with a strong focus on backend engineering, database management, and developing scalable web applications.                
                 </p>
                 <motion.button
                   className="mt-6 flex items-center gap-2 text-accent hover:text-accent/80 transition-colors group"
