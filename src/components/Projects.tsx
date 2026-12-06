@@ -5,14 +5,24 @@ import lld from "../assets/lld-platform.png";
 
 const projects = [
   {
-  title: "Fluke E-Commmerce",
-  description:"A full-stack e-commerce web application built with React, Node.js, Express, MongoDB, and Tailwind CSS, featuring product listings, authentication, shopping cart, order management, and a dedicated admin dashboard.",
-  stack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
-  image: fluke,
-  githubUrl: "https://github.com/Rohan-218/Fluke-Clothings",
-  liveUrl: "https://fluke-clothing.vercel.app/",
-  adminUrl: "https://fluke-admin.vercel.app/",
-},
+    title: "MeetUp",
+    description:
+      "MeetUp is a full-stack video meeting application for creating meetings, joining with a meeting code, collaborating by chat, and reviewing past sessions.",
+    stack: ["React", "Node.js", "Express", "PostgreSQL", "WebRTC", "Socket.IO", "Clerk", "Tailwind CSS"],
+    image:
+      "https://res.cloudinary.com/kikozips/image/upload/v1796580237/image_2026-12-06_233352229.png",
+    githubUrl: "https://github.com/Rohan-218/MeetUp.git",
+    liveUrl: "https://meet-up-one-snowy.vercel.app",
+  },
+  {
+    title: "Fluke E-Commmerce",
+    description:"A full-stack e-commerce web application built with React, Node.js, Express, MongoDB, and Tailwind CSS, featuring product listings, authentication, shopping cart, order management, and a dedicated admin dashboard.",
+    stack: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+    image: fluke,
+    githubUrl: "https://github.com/Rohan-218/Fluke-Clothings",
+    liveUrl: "https://fluke-clothing.vercel.app/",
+    adminUrl: "https://fluke-admin.vercel.app/",
+  },
   {
     title: "Bank Transaction System",
     description:
@@ -50,16 +60,6 @@ const projects = [
     image: youtubeHomepage,
     githubUrl: "https://github.com/Rohan-218/Youtube-Homepage-Clone.git",
     liveUrl: "https://rohan-218.github.io/Youtube-Homepage-Clone",
-  },
-  {
-    title: "Python_Projects",
-    description:
-      "This repository contains beginner-level Python projects designed for novice Python coders to practice and improve their skills.",
-    stack: ["Python"],
-    image:
-      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop",
-    githubUrl: "https://github.com/Rohan-218/Python_Projects.git",
-    liveUrl: "#",
   },
 ];
 
